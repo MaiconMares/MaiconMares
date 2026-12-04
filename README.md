@@ -2,6 +2,12 @@
 <h1 align="center">Hello 👋, I'm Maicon Mares, a software engineer from Brazil. 🎯️🚀️</h1>
 <h3 align="center">I have a broad background in Software Engineering. I currently work as a FullStack developer on Ruby on Rails and Web Development. I have interest in Web Development at general and I am open to new job proposals.</h3>
 
+### Open Source Maintainer
+* **Core Maintainer:** [Brasil Participativo](https://gitlab.com/lappis-unb/decidimbr/decidim-govbr) — Brazil's official federal digital participation platform (built with Ruby on Rails & Decidim).
+* **GitLab Profile:** [@maiconmares](https://gitlab.com/maiconmares)
+* **Organization:** LAPPIS / LabLivre (University of Brasília - UnB)
+
+
 <img align="right" alt="coding" width="300" src="https://media.giphy.com/media/lP8xu5t2DLGG045H8F/giphy.gif">
 
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> **About Me:**
